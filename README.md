@@ -1,6 +1,6 @@
 Projeto Opcional - Transformacoes Lineares em Imagens
 Fundamentos de Algebra Linear - Grupo 9
-SEU NOME COMPLETO - seulogin@cin.ufpe.br
+MARÍLIA SOFIA DE FRANCA SILVA - msfs2@cin.ufpe.br
 
 COMO RODAR (Python 3, sem bibliotecas externas)
 
